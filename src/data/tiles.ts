@@ -23,7 +23,7 @@ export const COLOR_META: Record<TileColor, ColorMeta> = {
     hex: '#229444',
     darkHex: '#176B30',
     softHex: '#D7F1DF',
-    characterImage: '/assets/characters/green.png',
+    characterImage: `${import.meta.env.BASE_URL}assets/characters/green.png`,
     characterAlt: 'Green character with sleepy eyes',
   },
   pink: {
@@ -32,7 +32,7 @@ export const COLOR_META: Record<TileColor, ColorMeta> = {
     hex: '#CC83B1',
     darkHex: '#9C5482',
     softHex: '#F7E5F0',
-    characterImage: '/assets/characters/pink.png',
+    characterImage: `${import.meta.env.BASE_URL}assets/characters/pink.png`,
     characterAlt: 'Pink character with flower eyes',
   },
   blue: {
@@ -41,7 +41,7 @@ export const COLOR_META: Record<TileColor, ColorMeta> = {
     hex: '#429BB8',
     darkHex: '#2B728A',
     softHex: '#DCEFF5',
-    characterImage: '/assets/characters/blue.png',
+    characterImage: `${import.meta.env.BASE_URL}assets/characters/blue.png`,
     characterAlt: 'Blue character with diamond eyes',
   },
   red: {
@@ -50,7 +50,7 @@ export const COLOR_META: Record<TileColor, ColorMeta> = {
     hex: '#D22B2B',
     darkHex: '#9A1B1B',
     softHex: '#FBE0E0',
-    characterImage: '/assets/characters/red.png',
+    characterImage: `${import.meta.env.BASE_URL}assets/characters/red.png`,
     characterAlt: 'Red character with side-eye',
   },
   orange: {
@@ -59,7 +59,7 @@ export const COLOR_META: Record<TileColor, ColorMeta> = {
     hex: '#EA9B2E',
     darkHex: '#B67115',
     softHex: '#FCECD5',
-    characterImage: '/assets/characters/orange.png',
+    characterImage: `${import.meta.env.BASE_URL}assets/characters/orange.png`,
     characterAlt: 'Orange character with tall eyes',
   },
 };
