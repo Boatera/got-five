@@ -1,0 +1,81 @@
+:root {
+  /* Got Five! Official Physical Palette */
+  --table-plum: #6d195f;
+  --table-plum-deep: #480c3e;
+  --board-kraft: #ead2b0;
+  --board-kraft-grain: #dec096;
+  --ink: #3e0a34;
+  --ink-muted: #6e3563;
+  --arrow-magenta: #8e1b77;
+  --arrow-magenta-deep: #6b1159;
+  --paper-cream: #fff9ee;
+  --paper-sheet: #fbf3e4;
+  --highlight-gold: #f5b727;
+  --rule-hairline: rgba(62, 10, 52, 0.16);
+
+  /* 5 Official Tile Colours */
+  --tile-green: #229444;
+  --tile-pink: #cc83b1;
+  --tile-blue: #429bb8;
+  --tile-red: #d22b2b;
+  --tile-orange: #ea9b2e;
+
+  /* Typography */
+  --font-display: 'Fredoka', system-ui, -apple-system, sans-serif;
+  --font-ui: 'Nunito', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-ui);
+  color: var(--ink);
+  /* Subtle tile-brick pattern inspired by the Got Five! player screen */
+  background-color: var(--table-plum-deep);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0 1px,
+      transparent 1px 64px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.025) 0 1px,
+      transparent 1px 44px
+    ),
+    radial-gradient(circle at 50% 0%, #862174 0%, #5a124d 55%, #3d0934 100%);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--highlight-gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
