@@ -166,12 +166,12 @@ export const StandTracker: React.FC<StandTrackerProps> = ({
                         candidates.length === 0 ? 'zero' : ''
                       }`}
                     >
-                      <span>
+                      {/* <span>
                         {candidates.length === 0 ? '0 left!' : `${candidates.length} left`}
                       </span>
                       <span>
                         {bounds.min}–{bounds.max}
-                      </span>
+                      </span> */}
                     </div>
 
                     {comparesForSlot.length > 0 && (
