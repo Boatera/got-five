@@ -77,7 +77,6 @@ export const StandTracker: React.FC<StandTrackerProps> = ({
             const isContradiction = candidates.length === 0;
             const colorMeta = slot.color ? COLOR_META[slot.color] : null;
             const slotDiff = inspectedImpact?.perSlotDiffs.find((d) => d.slotIndex === idx);
-            const bounds = deduction.slotBounds[idx];
             const comparesForSlot = state.compares.filter((c) => c.slotIndex === idx);
 
             let boxDisplay = '?';
